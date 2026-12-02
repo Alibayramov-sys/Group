@@ -1,0 +1,21 @@
+Keçdiyim dərslər:
+
+1. Linux əmrləri:
+   mkdir – yeni qovluq yaratmaq üçün
+   cd – qovluğun içinə daxil olmaq üçün
+   cd .. – bir üst qovluğa geri qayıtmaq üçün
+   ls – qovluğun içindəki faylları göstərmək üçün
+   rm – fayl silmək üçün
+   pwd – hazırda olduğum qovluğun yolunu göstərmək üçün
+
+2. Git və GitHub əmrləri:
+   git init – qovluğu Git repozitoriyasına çevirmək üçün
+   git add – faylı commit-ə hazırlamaq üçün
+   git commit – dəyişiklikləri yadda saxlamaq üçün
+   git push – faylları GitHub-a yükləmək üçün
+   git branch – yeni branch yaratmaq üçün
+   git merge – branch-ləri birləşdirmək üçün
+
+3. C# verilənlər tipləri:
+   int – tam ədədləri saxlamaq üçün
+   string – mətn saxlamaq üçün
