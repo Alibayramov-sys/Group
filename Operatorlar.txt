@@ -1,0 +1,12 @@
+Operatorlar:
+% – bölmədən qalanı tapmaq üçün (məsələn: 17 % 3 = 2)
+&& – hər iki şərt true olduqda nəticə true olur
+|| – şərtlərdən biri true olsa, nəticə true olur
+> – böyükdür
+< – kiçikdir
+== – bərabərdir
+
+Nümunələr:
+14 > 10 && 14 < 15 → true
+35 % 3 == 0 && 35 % 7 == 0 → false
+35 % 3 == 0 || 35 % 7 == 0 → true
