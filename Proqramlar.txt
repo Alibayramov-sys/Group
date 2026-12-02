@@ -1,0 +1,5 @@
+İstifadə etdiyim proqramlar:
+Git – versiya nəzarəti üçün
+GitHub – faylları internetdə saxlamaq üçün
+CMD – əmrləri yazmaq üçün
+Not Defteri – mətn faylları yaratmaq üçün
